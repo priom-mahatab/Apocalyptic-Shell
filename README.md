@@ -1,4 +1,4 @@
-# Project 7 - Apocalypse Shell
+# Apocalyptic Shell
 
 A custom Unix shell implementation in C with a linked-list-based process table for tracking and managing processes.
 
